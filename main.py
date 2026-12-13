@@ -4,7 +4,7 @@
 Basis (2026-12-13): BTC spot ~$48.4k, up ~10% on the week after the
 Dec 10 flush to ~$46.7k cleared leverage; a reclaim of $48k into thin
 holiday books favours short-covering toward the $51k shelf, not a chase
-past it. The call is $50,850.
+past it. The call is $50,850, one exact checkable number, no range.
 """
 import os, stat
 from pathlib import Path
